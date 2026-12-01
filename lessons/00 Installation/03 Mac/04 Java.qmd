@@ -1,0 +1,33 @@
+---
+title: "Java on Mac"
+---
+
+You need a **JDK** (Java Development Kit). A JDK includes `javac`, the compiler.
+
+```bash
+brew install --cask temurin
+```
+
+Open a new terminal and check both commands:
+
+```bash
+java -version
+javac -version
+```
+
+Both must show the same version.
+
+## Test it
+
+In your test folder (create a new folder for testing if you do not have one yet), create this file:
+
+{{< include ../_hello-java.qmd >}}
+
+Open Terminal in that folder, then compile and run it:
+
+```bash
+javac HelloWorld.java
+java HelloWorld
+```
+
+It should print `Hello World`. Notice that you include the file extension when compiling, but not when running. `javac` needs the name of the file to compile, while `java` needs the name of the class that contains `main`.

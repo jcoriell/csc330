@@ -1,0 +1,27 @@
+---
+title: "Python on Mac"
+---
+
+Your Mac may already have Python 3. Check:
+
+```bash
+python3 --version
+```
+
+If it prints a version, you are done. If it asks you to install developer tools, accept (this also covers the next section). If you want a newer Python, download the macOS installer from <https://www.python.org/downloads/> and run it. It includes `pip`.
+
+On a Mac, the command is `python3`, not `python`.
+
+## Test it
+
+Create a new folder for testing, and open Terminal in it (or use `cd` to get there). Create this file in the folder:
+
+{{< include ../_hello-python.qmd >}}
+
+Run it:
+
+```bash
+python3 HelloWorld.py
+```
+
+It should print `Hello World`. To run any Python file, type `python3` followed by the file's name.

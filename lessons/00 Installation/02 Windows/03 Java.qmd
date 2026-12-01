@@ -1,0 +1,37 @@
+---
+title: "Java on Windows"
+---
+
+You need a **JDK** (Java Development Kit). A JDK includes `javac`, the compiler. The smaller JRE (Java Runtime Environment) can only run Java.
+
+1. Download a JDK installer. You can use either of these:
+   - **OpenJDK:** go to <https://adoptium.net/> and download the Windows installer (`.msi`) for the latest **Temurin** JDK.
+   - **Oracle JDK:** Go to <https://www.oracle.com/java/technologies/downloads/> and download the Windows installer. You probably already have this one.
+
+   Run the installer you downloaded.
+2. If you chose Temurin, turn on the features **Add to PATH** and **Set JAVA_HOME variable** on the custom setup screen. If you chose Oracle, keep the defaults. In either case, if `javac` is not found in the next step, use the PATH fix below.
+3. Open a new terminal and check both commands:
+
+```bash
+java -version
+javac -version
+```
+
+Both must show the same version. If `javac` is not found, or the two versions differ, an older Java (often a JRE that came with your computer) is earlier on your PATH. Windows looks through PATH from top to bottom and uses the first match. That means `javac` can come from one Java and `java` from another, and code compiled with a newer version will fail to run on an older one.
+
+To fix it, press the Windows key, type **env**, open **Edit the system environment variables**, and click **Environment Variables**. Select **Path**, click **Edit**, and find the entry for your JDK, which looks like `C:\Program Files\Eclipse Adoptium\jdk-...\bin`. Use **Move Up** to put it at the top, click OK on every window, and open a new Git Bash.
+
+## Test it
+
+In your test folder (create a new folder for testing if you do not have one yet), create this file:
+
+{{< include ../_hello-java.qmd >}}
+
+Open Git Bash in that folder, then compile and run it:
+
+```bash
+javac HelloWorld.java
+java HelloWorld
+```
+
+It should print `Hello World`. Notice that you include the file extension when compiling, but not when running. `javac` needs the name of the file to compile, while `java` needs the name of the class that contains `main`.

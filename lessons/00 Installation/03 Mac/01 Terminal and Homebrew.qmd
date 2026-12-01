@@ -1,0 +1,11 @@
+---
+title: "Terminal and Homebrew on Mac"
+---
+
+Open the **Terminal** app. Press **Cmd + Space**, type **Terminal**, and press Enter.
+
+Next, install **Homebrew**, a package manager that makes installing the rest of the tools one command each. Go to <https://brew.sh> and run the install command it shows. When it finishes, it prints a couple of "Next steps" commands. Run those, then check it:
+
+```bash
+brew --version
+```

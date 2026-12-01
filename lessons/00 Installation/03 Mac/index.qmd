@@ -1,0 +1,19 @@
+---
+title: "Installation on Mac"
+---
+
+This guide gets Python, Java, C/C++, and C# working from a terminal on a Mac. Work through the pages in order. Remember to **close and reopen your terminal** after installing each tool.
+
+## Contents
+
+1. [Terminal and Homebrew](01 Terminal and Homebrew.qmd)
+
+2. [Python](02 Python.qmd)
+
+3. [C and C++](03 C and Cpp.qmd)
+
+4. [Java](04 Java.qmd)
+
+5. [C#](05 C Sharp.qmd)
+
+6. [Compiling Multiple Files](06 Compiling Multiple Files.qmd)

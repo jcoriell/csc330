@@ -1,0 +1,63 @@
+---
+title: "C# on Linux"
+---
+
+You need the **.NET SDK**, version **11**. Distribution packages for a brand-new .NET release can lag behind, so the first tab uses Microsoft's install script, which works on any distribution.
+
+::: {.panel-tabset}
+
+## Install script (any distribution)
+
+This puts the SDK in your home folder and needs no `sudo`:
+
+```bash
+wget https://dot.net/v1/dotnet-install.sh
+bash dotnet-install.sh --channel 11.0
+echo 'export DOTNET_ROOT=$HOME/.dotnet' >> ~/.bashrc
+echo 'export PATH=$PATH:$HOME/.dotnet' >> ~/.bashrc
+```
+
+Then open a new terminal.
+
+## Ubuntu / Debian
+
+If your release has it:
+
+```bash
+sudo apt update
+sudo apt install dotnet-sdk-11.0
+```
+
+## Fedora
+
+If your release has it:
+
+```bash
+sudo dnf install dotnet-sdk-11.0
+```
+
+## Arch
+
+```bash
+sudo pacman -S dotnet-sdk
+```
+
+:::
+
+Check it:
+
+```bash
+dotnet --version
+```
+
+## Test it
+
+In your test folder (create a new folder for testing if you do not have one yet), create this file:
+
+{{< include ../_hello-csharp.qmd >}}
+
+Then build and run it in a terminal. There are two ways to do this:
+
+{{< include ../_csharp-run.qmd >}}
+
+It should print `Hello World`.

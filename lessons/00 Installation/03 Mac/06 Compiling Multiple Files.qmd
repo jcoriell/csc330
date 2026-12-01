@@ -1,0 +1,13 @@
+---
+title: "Compiling Multiple Files on Mac"
+---
+
+Use the `*` wildcard to compile every file of a type at once:
+
+```bash
+clang++ -std=c++20 -o program *.cpp
+clang -o program *.c
+javac *.java
+```
+
+For C#, put all the `.cs` files in a project folder, and `dotnet run` compiles them together.

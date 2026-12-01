@@ -1,0 +1,29 @@
+---
+title: "Git Bash on Windows"
+---
+
+We use Git Bash as our terminal. It is a Linux-like terminal, so the commands you learn here work the same on Mac and Linux. It comes with Git for Windows.
+
+1. Go to <https://gitforwindows.org> and click **Download**. Run the installer you downloaded.
+2. On the **Select Components** screen, you can uncheck **Open Git GUI Here**, but make sure **Open Git Bash Here** stays checked.
+3. Keep clicking **Next** until you reach the screen titled **Adjusting the name of the initial branch in new repositories**. This is the important one. The default is "Let Git decide," which names the first branch `master`. Select **Override the default branch name for new repositories** and make sure the box contains:
+
+   ```
+   main
+   ```
+
+4. Keep the defaults on the remaining screens and click **Install**.
+
+Setting the name to `main` matters because we use `main` as the default branch name in this course (it is also what GitHub uses). If you leave the default, your new repositories will start with a branch called `master` and will not match what we show in class.
+
+::: {.callout-note title="Already have Git installed but using master?"}
+You do not need to reinstall it. Open Git Bash and run:
+
+```bash
+git config --global init.defaultBranch main
+```
+
+To check that it worked, run `git config --global init.defaultBranch`. It should print `main`.
+:::
+
+Now when you right-click inside a folder (with nothing selected), you will see **Open Git Bash here**. On Windows 11 you may have to click **Show more options** first, or hold **Shift** while right-clicking to skip that step.

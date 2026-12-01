@@ -1,0 +1,66 @@
+---
+title: "C and C++ on Windows"
+---
+
+For C and C++ it is recommended you use **WSL** (Windows Subsystem for Linux). It runs a Linux distribution inside Windows, so you get the standard Linux `gcc` and `g++`. This is the same system Gradescope will use to compile your code.
+
+1. Open PowerShell as an administrator. Press the Windows key, type **PowerShell**, right-click **Windows PowerShell**, and choose **Run as administrator**.
+2. Run:
+
+```powershell
+wsl --install
+```
+
+3. **Restart your computer** when it finishes. After the restart, an **Ubuntu** window opens (if it does not, press the Windows key and search for **Ubuntu**). It asks you to create a username and a password. When you type the password, nothing appears on the screen. That is normal, so just type it and press Enter.
+
+4. In the Ubuntu terminal, install the compilers:
+
+```bash
+sudo apt update
+sudo apt install build-essential
+```
+
+5. Check that they work:
+
+```bash
+g++ --version
+gcc --version
+```
+
+::: {.callout-note title="wsl --install gave an error?"}
+WSL needs Windows 10 (version 2004 or newer) or Windows 11. If the error mentions virtualization, it needs to be turned on in your computer's BIOS/UEFI settings. Search for your computer model plus "enable virtualization" for the steps.
+:::
+
+## Using WSL with your files
+
+You will compile C and C++ in the Ubuntu terminal, but your files can stay in normal Windows folders. The easiest way to get there is to open the folder in File Explorer, click the address bar, type `wsl`, and press Enter. An Ubuntu terminal opens already inside that folder.
+
+Your Windows drives are also available inside Ubuntu under `/mnt/`. For example, `C:\Users\you\Documents` is `/mnt/c/Users/you/Documents`.
+
+Everything else (Python, Java, and C#) still runs in Git Bash.
+
+## Test it
+
+In your test folder (create a new folder for testing if you do not have one yet), create these two files:
+
+{{< include ../_hello-cpp.qmd >}}
+
+{{< include ../_hello-c.qmd >}}
+
+Open an Ubuntu terminal in that folder (open the folder in File Explorer, type `wsl` in the address bar, and press Enter). Then compile and run each one.
+
+**C++**
+
+```bash
+g++ -std=c++20 -o HelloWorld HelloWorld.cpp
+./HelloWorld
+```
+
+**C**
+
+```bash
+gcc -o HelloWorldC HelloWorld.c
+./HelloWorldC
+```
+
+Each should print `Hello World`. The `-o` flag sets the name of the program that is created. Without it, you get `a.out`.

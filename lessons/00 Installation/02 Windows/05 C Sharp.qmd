@@ -1,0 +1,24 @@
+---
+title: "C# on Windows"
+---
+
+You need the **.NET SDK**, version **11**. 
+
+1. Run `winget install Microsoft.DotNet.SDK.11`, or download the SDK installer from <https://dotnet.microsoft.com/download>. Choose **x64** for most computers or **Arm64** for Windows on ARM.
+2. Open a new terminal and check it:
+
+```bash
+dotnet --version
+```
+
+## Test it
+
+In your test folder (create a new folder for testing if you do not have one yet), create this file:
+
+{{< include ../_hello-csharp.qmd >}}
+
+Then build and run it in Git Bash. There are two ways to do this:
+
+{{< include ../_csharp-run.qmd >}}
+
+It should print `Hello World`.

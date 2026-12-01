@@ -1,0 +1,23 @@
+---
+title: "Installation on Windows"
+---
+
+This guide gets Python, Java, C/C++, and C# working from a terminal on Windows. Work through the pages in order. Remember to **close and reopen your terminal** after installing each tool.
+
+::: {.callout-tip title="Using winget"}
+The C# install can be done with `winget`, which is built into Windows 10 and 11. Run that command in PowerShell or Command Prompt. If `winget` is not available, the C# page also gives a download link. Everything else is installed from its own download, so you will not need `winget` until the C# page.
+:::
+
+## Contents
+
+1. [Git Bash](01 Git Bash.qmd)
+
+2. [Python](02 Python.qmd)
+
+3. [Java](03 Java.qmd)
+
+4. [C and C++](04 C and Cpp.qmd)
+
+5. [C#](05 C Sharp.qmd)
+
+6. [Compiling Multiple Files](06 Compiling Multiple Files.qmd)

@@ -1,0 +1,75 @@
+project:
+  type: website
+  output-dir: docs
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+
+
+website:
+  page-navigation: true
+  title: "CSC 330 Programming Languages"
+  sidebar:
+    collapsible: true
+    search: true
+    contents:
+      - text: Home
+        href: "index.qmd"
+
+      - section: "Lessons"
+        contents:
+          - section: "00 Installation"
+            href: "lessons/00 Installation/index.qmd"
+            contents:
+              - text: "Overview"
+                href: "lessons/00 Installation/01 Overview.qmd"
+
+              - section: "Installation on Windows"
+                href: "lessons/00 Installation/02 Windows/index.qmd"
+                contents:
+                  - text: "Git Bash"
+                    href: "lessons/00 Installation/02 Windows/01 Git Bash.qmd"
+                  - text: "Python"
+                    href: "lessons/00 Installation/02 Windows/02 Python.qmd"
+                  - text: "Java"
+                    href: "lessons/00 Installation/02 Windows/03 Java.qmd"
+                  - text: "C and C++"
+                    href: "lessons/00 Installation/02 Windows/04 C and Cpp.qmd"
+                  - text: "C#"
+                    href: "lessons/00 Installation/02 Windows/05 C Sharp.qmd"
+                  - text: "Compiling Multiple Files"
+                    href: "lessons/00 Installation/02 Windows/06 Compiling Multiple Files.qmd"
+
+              - section: "Installation on Mac"
+                href: "lessons/00 Installation/03 Mac/index.qmd"
+                contents:
+                  - text: "Terminal and Homebrew"
+                    href: "lessons/00 Installation/03 Mac/01 Terminal and Homebrew.qmd"
+                  - text: "Python"
+                    href: "lessons/00 Installation/03 Mac/02 Python.qmd"
+                  - text: "C and C++"
+                    href: "lessons/00 Installation/03 Mac/03 C and Cpp.qmd"
+                  - text: "Java"
+                    href: "lessons/00 Installation/03 Mac/04 Java.qmd"
+                  - text: "C#"
+                    href: "lessons/00 Installation/03 Mac/05 C Sharp.qmd"
+                  - text: "Compiling Multiple Files"
+                    href: "lessons/00 Installation/03 Mac/06 Compiling Multiple Files.qmd"
+
+              - section: "Installation on Linux"
+                href: "lessons/00 Installation/04 Linux/index.qmd"
+                contents:
+                  - text: "Python"
+                    href: "lessons/00 Installation/04 Linux/01 Python.qmd"
+                  - text: "C and C++"
+                    href: "lessons/00 Installation/04 Linux/02 C and Cpp.qmd"
+                  - text: "Java"
+                    href: "lessons/00 Installation/04 Linux/03 Java.qmd"
+                  - text: "C#"
+                    href: "lessons/00 Installation/04 Linux/04 C Sharp.qmd"
+                  - text: "Compiling Multiple Files"
+                    href: "lessons/00 Installation/04 Linux/05 Compiling Multiple Files.qmd"

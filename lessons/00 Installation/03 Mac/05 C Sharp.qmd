@@ -1,0 +1,27 @@
+---
+title: "C# on Mac"
+---
+
+You need the **.NET SDK**, version **11**.
+
+```bash
+brew install --cask dotnet-sdk
+```
+
+Open a new terminal and check it:
+
+```bash
+dotnet --version
+```
+
+## Test it
+
+In your test folder (create a new folder for testing if you do not have one yet), create this file:
+
+{{< include ../_hello-csharp.qmd >}}
+
+Then build and run it in Terminal. There are two ways to do this:
+
+{{< include ../_csharp-run.qmd >}}
+
+It should print `Hello World`.

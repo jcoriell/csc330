@@ -1,0 +1,51 @@
+---
+title: "Java on Linux"
+---
+
+You need a **JDK** (Java Development Kit). A JDK includes `javac`, the compiler.
+
+::: {.panel-tabset}
+
+## Ubuntu / Debian
+
+```bash
+sudo apt install default-jdk
+```
+
+## Fedora
+
+```bash
+sudo dnf install java-latest-openjdk-devel
+```
+
+## Arch
+
+```bash
+sudo pacman -S jdk-openjdk
+```
+
+:::
+
+Check both commands:
+
+```bash
+java -version
+javac -version
+```
+
+Both must show the same version. If you have several Java versions installed, on Ubuntu and Debian you can pick one with `sudo update-alternatives --config java` and `sudo update-alternatives --config javac`.
+
+## Test it
+
+In your test folder (create a new folder for testing if you do not have one yet), create this file:
+
+{{< include ../_hello-java.qmd >}}
+
+Open a terminal in that folder, then compile and run it:
+
+```bash
+javac HelloWorld.java
+java HelloWorld
+```
+
+It should print `Hello World`. Notice that you include the file extension when compiling, but not when running. `javac` needs the name of the file to compile, while `java` needs the name of the class that contains `main`.

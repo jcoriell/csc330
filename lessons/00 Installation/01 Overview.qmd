@@ -1,0 +1,40 @@
+---
+title: "Installation Overview"
+---
+
+To follow along in class and run the code examples, you need to be able to compile and run code in four languages from a **terminal**. It is not enough to run code from an editor like VS Code, because our assignments are graded by running your programs from the command line.
+
+## What to install
+
+| Language | What you need | Version |
+|---|---|---|
+| Python | Python 3 | any recent Python 3 |
+| Java | JDK (the *Development* Kit, not just the runtime) | any recent version |
+| C++ (and C) | `g++` / `gcc`, or `clang++` on a Mac | one that supports C++20 |
+| C# | .NET SDK | **11** (the current release) |
+
+## Pick your system
+
+Each guide covers the terminal, Python, Java, C and C++, and C#, with one page per tool. Every language page ends with a Hello World test so you can confirm that language works before moving on.
+
+- [Windows](02 Windows/index.qmd)
+- [Mac](03 Mac/index.qmd)
+- [Linux](04 Linux/index.qmd)
+
+## Check that everything works
+
+When you are done, these five commands should each print a version number and not an error. (On Windows, use `python` instead of `python3`, and run `g++` in the Ubuntu (WSL) terminal. On a Mac, use `clang++` instead of `g++`.)
+
+```bash
+python3 --version
+java -version
+javac -version
+g++ --version
+dotnet --version
+```
+
+`java -version` and `javac -version` must show the **same** version. If they differ, an older Java is earlier on your PATH, and the guide for your system explains how to fix that.
+
+## A note on PATH
+
+After installing any tool, **close your terminal and open a new one**. A terminal only looks up the PATH once, when it starts, so tools installed afterward will say "command not found" until you reopen it.

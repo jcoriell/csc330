@@ -1,0 +1,48 @@
+---
+title: "Python on Linux"
+---
+
+Most distributions already include Python 3. Check:
+
+```bash
+python3 --version
+```
+
+If it is missing:
+
+::: {.panel-tabset}
+
+## Ubuntu / Debian
+
+```bash
+sudo apt update
+sudo apt install python3
+```
+
+## Fedora
+
+```bash
+sudo dnf install python3
+```
+
+## Arch
+
+```bash
+sudo pacman -S python
+```
+
+:::
+
+## Test it
+
+Create a new folder for testing, and open a terminal in it (or use `cd` to get there). Create this file in the folder:
+
+{{< include ../_hello-python.qmd >}}
+
+Run it:
+
+```bash
+python3 HelloWorld.py
+```
+
+It should print `Hello World`. To run any Python file, type `python3` followed by the file's name.

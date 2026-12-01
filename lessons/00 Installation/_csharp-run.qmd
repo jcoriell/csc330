@@ -1,0 +1,20 @@
+**Option 1: a project.** This is the normal way to build C# and works with any SDK version. A project folder compiles every `.cs` file inside it.
+
+```bash
+dotnet new console -o HelloWorld
+cd HelloWorld
+```
+
+Replace the contents of the generated `Program.cs` with the Hello World code, then run:
+
+```bash
+dotnet run
+```
+
+**Option 2: a single file.** With .NET 10 or newer you can skip the project and run one file directly:
+
+```bash
+dotnet run HelloWorld.cs
+```
+
+This is handy for small programs that live in one file, but it only works with a single file at a time. Anything with several `.cs` files needs a project.

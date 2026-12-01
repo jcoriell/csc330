@@ -1,0 +1,29 @@
+---
+title: "Python on Windows"
+---
+
+1. Download the Python installer from <https://www.python.org/downloads/> and run it.
+2. On the first screen, check **Add python.exe to PATH** before you click **Install Now**.
+3. Open a new Git Bash and check it:
+
+```bash
+python --version
+```
+
+## Test it
+
+Create a new folder for testing, and open Git Bash in it (right-click inside the folder and choose **Open Git Bash here**). Create this file in the folder:
+
+{{< include ../_hello-python.qmd >}}
+
+Run it:
+
+```bash
+python HelloWorld.py
+```
+
+It should print `Hello World`. To run any Python file, type `python` followed by the file's name.
+
+::: {.callout-note title="Python opens the Microsoft Store?"}
+If typing `python` opens the Microsoft Store instead, open **Settings > Apps > Advanced app settings > App execution aliases** and turn off the two **python.exe** and **python3.exe** entries.
+:::

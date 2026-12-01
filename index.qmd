@@ -1,0 +1,13 @@
+---
+title: "CSC 330 Programming Languages"
+---
+
+Welcome to CSC 330. This site holds the course notes and setup guides.
+
+## Getting started
+
+Before the first lecture, set up your computer so you can compile and run code in **Python, Java, C++, and C#** from a terminal. Start with the [installation overview](lessons/00 Installation/01 Overview.qmd), then follow the guide for your system:
+
+- [Windows](lessons/00 Installation/02 Windows/index.qmd)
+- [Mac](lessons/00 Installation/03 Mac/index.qmd)
+- [Linux](lessons/00 Installation/04 Linux/index.qmd)

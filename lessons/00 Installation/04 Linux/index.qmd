@@ -1,0 +1,21 @@
+---
+title: "Installation on Linux"
+---
+
+This guide gets Python, Java, C/C++, and C# working from a terminal on Linux. Open your terminal app to begin. Commands are shown for the most common distributions. Pick the tab for yours.
+
+::: {.callout-note title="Using Windows with WSL?"}
+WSL runs Ubuntu, so follow the **Ubuntu / Debian** tabs.
+:::
+
+## Contents
+
+1. [Python](01 Python.qmd)
+
+2. [C and C++](02 C and Cpp.qmd)
+
+3. [Java](03 Java.qmd)
+
+4. [C#](04 C Sharp.qmd)
+
+5. [Compiling Multiple Files](05 Compiling Multiple Files.qmd)

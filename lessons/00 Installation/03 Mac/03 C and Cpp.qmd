@@ -1,0 +1,53 @@
+---
+title: "C and C++ on Mac"
+---
+
+Apple's **Command Line Tools** include everything you need. Install them with:
+
+```bash
+xcode-select --install
+```
+
+Click **Install** in the window that appears and wait for it to finish. If it says the tools are already installed, you are set. Check it:
+
+```bash
+clang++ --version
+```
+
+::: {.callout-note title="Did you know" .column-margin}
+You do not need the full Xcode app from the App Store. The Command Line Tools are enough.
+:::
+
+::: {.callout-warning title="Do not use Homebrew's gcc"}
+The version you run as `g++-14` or similar can fail on a Mac with confusing errors that come from Apple's own system headers, not from your code. Use `clang++`, which is what this guide uses. On a Mac, the command `g++` is just another name for `clang++`.
+:::
+
+::: {.callout-tip title="Works on your Mac but not on Gradescope?"}
+Gradescope compiles your C++ with `g++` on Linux, which is stricter than your Mac about missing `#include` lines. If a program works on your Mac but fails to compile on Gradescope, check that you included every header you use, such as `<vector>` and `<string>`.
+:::
+
+## Test it
+
+In your test folder (create a new folder for testing if you do not have one yet), create these two files:
+
+{{< include ../_hello-cpp.qmd >}}
+
+{{< include ../_hello-c.qmd >}}
+
+Open Terminal in that folder, then compile and run each one.
+
+**C++**
+
+```bash
+clang++ -std=c++20 -o HelloWorld HelloWorld.cpp
+./HelloWorld
+```
+
+**C**
+
+```bash
+clang -o HelloWorldC HelloWorld.c
+./HelloWorldC
+```
+
+Each should print `Hello World`. The `-o` flag sets the name of the program that is created. Without it, you get `a.out`.
