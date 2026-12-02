@@ -73,3 +73,6 @@ website:
                     href: "lessons/00 Installation/04 Linux/04 C Sharp.qmd"
                   - text: "Compiling Multiple Files"
                     href: "lessons/00 Installation/04 Linux/05 Compiling Multiple Files.qmd"
+
+              - text: "Take It Further"
+                href: "lessons/00 Installation/05 Take It Further.qmd"

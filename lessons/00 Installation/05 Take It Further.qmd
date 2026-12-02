@@ -1,0 +1,130 @@
+---
+title: "Take It Further"
+---
+
+To get a bit more practice in each language, let's write a slightly bigger program in each of **Python, Java, C++, and C#**. 
+
+## The program
+
+Your program will ask for a person's **name** and their scores on **three quizzes**. It greets the person by name, then tells them their average quiz score.
+
+Here is a sample run. The input typed by the user is shown in red.
+
+```{=html}
+<pre><code>What is your name? <span style="color: #e00000; font-weight: bold;">Alice</span>
+Enter your first quiz score: <span style="color: #e00000; font-weight: bold;">90</span>
+Enter your second quiz score: <span style="color: #e00000; font-weight: bold;">85</span>
+Enter your third quiz score: <span style="color: #e00000; font-weight: bold;">80</span>
+Hello, Alice!
+Your average quiz score is: 85.0</code></pre>
+```
+
+
+## Requirements
+
+1. Create a new file in each language. Following each language's naming convention, the files could be named `quiz_average.py`, `QuizAverage.java`, `quiz_average.cpp`, and `QuizAverage.cs`.
+
+2. Ask the user for their name, then for each quiz score. Show a prompt before each one, as in the sample.
+
+3. Scores could have decimals (like `92.5`), so store them as an appropriate type (not ints).
+
+4. Write a **custom function** that takes the three scores and **returns their average**. 
+
+5. Print the greeting and the average, worded like the sample.
+
+6. Use appropriate idioms and conventions of each language (for example, how it names functions and how it prints).
+
+::: {.callout-tip title="Hints (click to reveal)" collapse="true"}
+
+Each tab shows how that language declares a function and reads input. Writing the rest of the program is up to you.
+
+::: {.panel-tabset}
+
+## Python
+
+Read input with `input()`. It always gives you text, so convert a score with `float()`:
+
+```python
+name = input("What is your name? ")
+first = float(input("Enter your first quiz score: "))
+```
+
+A function is declared with `def`. Define it above the code that calls it:
+
+```python
+def average(a, b, c):
+    # return the average of a, b, and c
+```
+
+## Java
+
+Use a `Scanner` to read input. `nextLine()` reads text and `nextDouble()` reads a decimal number:
+
+```java
+import java.util.Scanner;
+
+Scanner scanner = new Scanner(System.in);
+String name = scanner.nextLine();
+double first = scanner.nextDouble();
+```
+
+In Java, a function is a method inside your class. Give it the `static` keyword so `main` can call it directly:
+
+```java
+public static double average(double a, double b, double c) {
+    // return the average of a, b, and c
+}
+```
+
+## C++
+
+Use `std::getline` to read a whole line of text (a name might have a space in it), and `std::cin >>` to read a number:
+
+```cpp
+std::string name;
+double first;
+
+std::getline(std::cin, name);
+std::cin >> first;
+```
+
+You will need `#include <string>` for `std::string`. A C++ function must be declared **above** the code that calls it:
+
+```cpp
+double average(double a, double b, double c) {
+    // return the average of a, b, and c
+}
+```
+
+## C\#
+
+Use `Console.ReadLine()` to read a line of text, and `double.Parse()` to convert it to a number:
+
+```csharp
+string name = System.Console.ReadLine();
+double first = double.Parse(System.Console.ReadLine());
+```
+
+A function is a method inside your class. By C# convention, method names start with a capital letter:
+
+```csharp
+static double Average(double a, double b, double c) {
+    // return the average of a, b, and c
+}
+```
+
+You may see warnings about "possible null" values when you build. They are safe to ignore for this exercise.
+
+:::
+
+:::
+
+## Running your programs
+
+Compile and run each program the same way you did for Hello World. The page for your operating system and language shows the exact commands.
+
+Some things to check when you are done:
+
+- Does the average come out right? Try three scores you can average in your head, such as `90`, `85`, and `80`.
+- Does it work with a score that has a decimal, like `92.5`?
+- Did you do the averaging in your custom function and not in `main`?

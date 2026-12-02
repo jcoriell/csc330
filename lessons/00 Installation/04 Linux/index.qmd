@@ -19,3 +19,7 @@ WSL runs Ubuntu, so follow the **Ubuntu / Debian** tabs.
 4. [C#](04 C Sharp.qmd)
 
 5. [Compiling Multiple Files](05 Compiling Multiple Files.qmd)
+
+## Take it further
+
+When all four Hello World tests work, try [Take It Further](../05 Take It Further.qmd).

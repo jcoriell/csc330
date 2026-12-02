@@ -24,6 +24,18 @@
     ]
   },
   {
+    "objectID": "lessons/00 Installation/03 Mac/index.html#take-it-further",
+    "href": "lessons/00 Installation/03 Mac/index.html#take-it-further",
+    "title": "Installation on Mac",
+    "section": "Take it further",
+    "text": "Take it further\nWhen all four Hello World tests work, try Take It Further.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Mac"
+    ]
+  },
+  {
     "objectID": "lessons/00 Installation/03 Mac/02 Python.html",
     "href": "lessons/00 Installation/03 Mac/02 Python.html",
     "title": "Python on Mac",
@@ -171,7 +183,7 @@
     "href": "lessons/00 Installation/index.html",
     "title": "Installation",
     "section": "",
-    "text": "Overview\nInstallation on Windows\nInstallation on Mac\nInstallation on Linux",
+    "text": "Overview\nInstallation on Windows\nInstallation on Mac\nInstallation on Linux\nTake It Further",
     "crumbs": [
       "Lessons",
       "00 Installation"
@@ -182,145 +194,23 @@
     "href": "lessons/00 Installation/index.html#contents",
     "title": "Installation",
     "section": "",
-    "text": "Overview\nInstallation on Windows\nInstallation on Mac\nInstallation on Linux",
+    "text": "Overview\nInstallation on Windows\nInstallation on Mac\nInstallation on Linux\nTake It Further",
     "crumbs": [
       "Lessons",
       "00 Installation"
     ]
   },
   {
-    "objectID": "lessons/00 Installation/02 Windows/index.html",
-    "href": "lessons/00 Installation/02 Windows/index.html",
-    "title": "Installation on Windows",
+    "objectID": "lessons/00 Installation/02 Windows/01 Git Bash.html",
+    "href": "lessons/00 Installation/02 Windows/01 Git Bash.html",
+    "title": "Git Bash on Windows",
     "section": "",
-    "text": "This guide gets Python, Java, C/C++, and C# working from a terminal on Windows. Work through the pages in order. Remember to close and reopen your terminal after installing each tool.",
-    "crumbs": [
-      "Lessons",
-      "00 Installation",
-      "Installation on Windows"
-    ]
-  },
-  {
-    "objectID": "lessons/00 Installation/02 Windows/index.html#contents",
-    "href": "lessons/00 Installation/02 Windows/index.html#contents",
-    "title": "Installation on Windows",
-    "section": "Contents",
-    "text": "Contents\n\nGit Bash\nPython\nJava\nC and C++\nC#\nCompiling Multiple Files",
-    "crumbs": [
-      "Lessons",
-      "00 Installation",
-      "Installation on Windows"
-    ]
-  },
-  {
-    "objectID": "lessons/00 Installation/02 Windows/06 Compiling Multiple Files.html",
-    "href": "lessons/00 Installation/02 Windows/06 Compiling Multiple Files.html",
-    "title": "Compiling Multiple Files on Windows",
-    "section": "",
-    "text": "Use the * wildcard to compile every file of a type at once. For C and C++, run these in the Ubuntu terminal:\ng++ -std=c++20 -o program *.cpp\ngcc -o program *.c\nFor Java, run this in Git Bash:\njavac *.java\nFor C#, put all the .cs files in a project folder, and dotnet run compiles them together.",
+    "text": "We use Git Bash as our terminal. It is a Linux-like terminal, so the commands you learn here work the same on Mac and Linux. It comes with Git for Windows.\n\nGo to https://gitforwindows.org and click Download. Run the installer you downloaded.\nOn the Select Components screen, you can uncheck Open Git GUI Here, but make sure Open Git Bash Here stays checked.\nKeep clicking Next until you reach the screen titled Adjusting the name of the initial branch in new repositories. This is the important one. The default is “Let Git decide,” which names the first branch master. Select Override the default branch name for new repositories and make sure the box contains:\nmain\nKeep the defaults on the remaining screens and click Install.\n\nSetting the name to main matters because we use main as the default branch name in this course (it is also what GitHub uses). If you leave the default, your new repositories will start with a branch called master and will not match what we show in class.\n\n\n\n\n\n\nNoteAlready have Git installed but using master?\n\n\n\nYou do not need to reinstall it. Open Git Bash and run:\ngit config --global init.defaultBranch main\nTo check that it worked, run git config --global init.defaultBranch. It should print main.\n\n\nNow when you right-click inside a folder (with nothing selected), you will see Open Git Bash here. On Windows 11 you may have to click Show more options first, or hold Shift while right-clicking to skip that step.",
     "crumbs": [
       "Lessons",
       "00 Installation",
       "Installation on Windows",
-      "Compiling Multiple Files"
-    ]
-  },
-  {
-    "objectID": "lessons/00 Installation/02 Windows/05 C Sharp.html",
-    "href": "lessons/00 Installation/02 Windows/05 C Sharp.html",
-    "title": "C# on Windows",
-    "section": "",
-    "text": "You need the .NET SDK, version 11.",
-    "crumbs": [
-      "Lessons",
-      "00 Installation",
-      "Installation on Windows",
-      "C#"
-    ]
-  },
-  {
-    "objectID": "lessons/00 Installation/02 Windows/05 C Sharp.html#test-it",
-    "href": "lessons/00 Installation/02 Windows/05 C Sharp.html#test-it",
-    "title": "C# on Windows",
-    "section": "Test it",
-    "text": "Test it\nIn your test folder (create a new folder for testing if you do not have one yet), create this file:\nHelloWorld.cs\npublic class Program {\n    public static void Main(string[] args) {\n        System.Console.WriteLine(\"Hello World\");\n    }\n}\nThen build and run it in Git Bash. There are two ways to do this:\nOption 1: a project. This is the normal way to build C# and works with any SDK version. A project folder compiles every .cs file inside it.\ndotnet new console -o HelloWorld\ncd HelloWorld\nReplace the contents of the generated Program.cs with the Hello World code, then run:\ndotnet run\nOption 2: a single file. With .NET 10 or newer you can skip the project and run one file directly:\ndotnet run HelloWorld.cs\nThis is handy for small programs that live in one file, but it only works with a single file at a time. Anything with several .cs files needs a project.\nIt should print Hello World.",
-    "crumbs": [
-      "Lessons",
-      "00 Installation",
-      "Installation on Windows",
-      "C#"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "CSC 330 Programming Languages",
-    "section": "",
-    "text": "Welcome to CSC 330. This site holds the course notes and setup guides.",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#getting-started",
-    "href": "index.html#getting-started",
-    "title": "CSC 330 Programming Languages",
-    "section": "Getting started",
-    "text": "Getting started\nBefore the first lecture, set up your computer so you can compile and run code in Python, Java, C++, and C# from a terminal. Start with the installation overview, then follow the guide for your system:\n\nWindows\nMac\nLinux",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "lessons/00 Installation/02 Windows/03 Java.html",
-    "href": "lessons/00 Installation/02 Windows/03 Java.html",
-    "title": "Java on Windows",
-    "section": "",
-    "text": "You need a JDK (Java Development Kit). A JDK includes javac, the compiler. The smaller JRE (Java Runtime Environment) can only run Java.\nBoth must show the same version. If javac is not found, or the two versions differ, an older Java (often a JRE that came with your computer) is earlier on your PATH. Windows looks through PATH from top to bottom and uses the first match. That means javac can come from one Java and java from another, and code compiled with a newer version will fail to run on an older one.\nTo fix it, press the Windows key, type env, open Edit the system environment variables, and click Environment Variables. Select Path, click Edit, and find the entry for your JDK, which looks like C:\\Program Files\\Eclipse Adoptium\\jdk-...\\bin. Use Move Up to put it at the top, click OK on every window, and open a new Git Bash.",
-    "crumbs": [
-      "Lessons",
-      "00 Installation",
-      "Installation on Windows",
-      "Java"
-    ]
-  },
-  {
-    "objectID": "lessons/00 Installation/02 Windows/03 Java.html#test-it",
-    "href": "lessons/00 Installation/02 Windows/03 Java.html#test-it",
-    "title": "Java on Windows",
-    "section": "Test it",
-    "text": "Test it\nIn your test folder (create a new folder for testing if you do not have one yet), create this file:\nHelloWorld.java\npublic class HelloWorld {\n    public static void main(String[] args) {\n        System.out.println(\"Hello World\");\n    }\n}\nOpen Git Bash in that folder, then compile and run it:\njavac HelloWorld.java\njava HelloWorld\nIt should print Hello World. Notice that you include the file extension when compiling, but not when running. javac needs the name of the file to compile, while java needs the name of the class that contains main.",
-    "crumbs": [
-      "Lessons",
-      "00 Installation",
-      "Installation on Windows",
-      "Java"
-    ]
-  },
-  {
-    "objectID": "lessons/00 Installation/02 Windows/02 Python.html",
-    "href": "lessons/00 Installation/02 Windows/02 Python.html",
-    "title": "Python on Windows",
-    "section": "",
-    "text": "Download the Python installer from https://www.python.org/downloads/ and run it.\nOn the first screen, check Add python.exe to PATH before you click Install Now.\nOpen a new Git Bash and check it:",
-    "crumbs": [
-      "Lessons",
-      "00 Installation",
-      "Installation on Windows",
-      "Python"
-    ]
-  },
-  {
-    "objectID": "lessons/00 Installation/02 Windows/02 Python.html#test-it",
-    "href": "lessons/00 Installation/02 Windows/02 Python.html#test-it",
-    "title": "Python on Windows",
-    "section": "Test it",
-    "text": "Test it\nCreate a new folder for testing, and open Git Bash in it (right-click inside the folder and choose Open Git Bash here). Create this file in the folder:\nHelloWorld.py\nprint(\"Hello World\")\nRun it:\npython HelloWorld.py\nIt should print Hello World. To run any Python file, type python followed by the file’s name.\n\n\n\n\n\n\nNotePython opens the Microsoft Store?\n\n\n\nIf typing python opens the Microsoft Store instead, open Settings &gt; Apps &gt; Advanced app settings &gt; App execution aliases and turn off the two python.exe and python3.exe entries.",
-    "crumbs": [
-      "Lessons",
-      "00 Installation",
-      "Installation on Windows",
-      "Python"
+      "Git Bash"
     ]
   },
   {
@@ -363,16 +253,198 @@
     ]
   },
   {
-    "objectID": "lessons/00 Installation/02 Windows/01 Git Bash.html",
-    "href": "lessons/00 Installation/02 Windows/01 Git Bash.html",
-    "title": "Git Bash on Windows",
+    "objectID": "lessons/00 Installation/02 Windows/02 Python.html",
+    "href": "lessons/00 Installation/02 Windows/02 Python.html",
+    "title": "Python on Windows",
     "section": "",
-    "text": "We use Git Bash as our terminal. It is a Linux-like terminal, so the commands you learn here work the same on Mac and Linux. It comes with Git for Windows.\n\nGo to https://gitforwindows.org and click Download. Run the installer you downloaded.\nOn the Select Components screen, you can uncheck Open Git GUI Here, but make sure Open Git Bash Here stays checked.\nKeep clicking Next until you reach the screen titled Adjusting the name of the initial branch in new repositories. This is the important one. The default is “Let Git decide,” which names the first branch master. Select Override the default branch name for new repositories and make sure the box contains:\nmain\nKeep the defaults on the remaining screens and click Install.\n\nSetting the name to main matters because we use main as the default branch name in this course (it is also what GitHub uses). If you leave the default, your new repositories will start with a branch called master and will not match what we show in class.\n\n\n\n\n\n\nNoteAlready have Git installed but using master?\n\n\n\nYou do not need to reinstall it. Open Git Bash and run:\ngit config --global init.defaultBranch main\nTo check that it worked, run git config --global init.defaultBranch. It should print main.\n\n\nNow when you right-click inside a folder (with nothing selected), you will see Open Git Bash here. On Windows 11 you may have to click Show more options first, or hold Shift while right-clicking to skip that step.",
+    "text": "Download the Python installer from https://www.python.org/downloads/ and run it.\nOn the first screen, check Add python.exe to PATH before you click Install Now.\nOpen a new Git Bash and check it:",
     "crumbs": [
       "Lessons",
       "00 Installation",
       "Installation on Windows",
-      "Git Bash"
+      "Python"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/02 Windows/02 Python.html#test-it",
+    "href": "lessons/00 Installation/02 Windows/02 Python.html#test-it",
+    "title": "Python on Windows",
+    "section": "Test it",
+    "text": "Test it\nCreate a new folder for testing, and open Git Bash in it (right-click inside the folder and choose Open Git Bash here). Create this file in the folder:\nHelloWorld.py\nprint(\"Hello World\")\nRun it:\npython HelloWorld.py\nIt should print Hello World. To run any Python file, type python followed by the file’s name.\n\n\n\n\n\n\nNotePython opens the Microsoft Store?\n\n\n\nIf typing python opens the Microsoft Store instead, open Settings &gt; Apps &gt; Advanced app settings &gt; App execution aliases and turn off the two python.exe and python3.exe entries.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Windows",
+      "Python"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/02 Windows/03 Java.html",
+    "href": "lessons/00 Installation/02 Windows/03 Java.html",
+    "title": "Java on Windows",
+    "section": "",
+    "text": "You need a JDK (Java Development Kit). A JDK includes javac, the compiler. The smaller JRE (Java Runtime Environment) can only run Java.\nBoth must show the same version. If javac is not found, or the two versions differ, an older Java (often a JRE that came with your computer) is earlier on your PATH. Windows looks through PATH from top to bottom and uses the first match. That means javac can come from one Java and java from another, and code compiled with a newer version will fail to run on an older one.\nTo fix it, press the Windows key, type env, open Edit the system environment variables, and click Environment Variables. Select Path, click Edit, and find the entry for your JDK, which looks like C:\\Program Files\\Eclipse Adoptium\\jdk-...\\bin. Use Move Up to put it at the top, click OK on every window, and open a new Git Bash.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Windows",
+      "Java"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/02 Windows/03 Java.html#test-it",
+    "href": "lessons/00 Installation/02 Windows/03 Java.html#test-it",
+    "title": "Java on Windows",
+    "section": "Test it",
+    "text": "Test it\nIn your test folder (create a new folder for testing if you do not have one yet), create this file:\nHelloWorld.java\npublic class HelloWorld {\n    public static void main(String[] args) {\n        System.out.println(\"Hello World\");\n    }\n}\nOpen Git Bash in that folder, then compile and run it:\njavac HelloWorld.java\njava HelloWorld\nIt should print Hello World. Notice that you include the file extension when compiling, but not when running. javac needs the name of the file to compile, while java needs the name of the class that contains main.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Windows",
+      "Java"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "CSC 330 Programming Languages",
+    "section": "",
+    "text": "Welcome to CSC 330. This site holds the course notes and setup guides.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "index.html#getting-started",
+    "href": "index.html#getting-started",
+    "title": "CSC 330 Programming Languages",
+    "section": "Getting started",
+    "text": "Getting started\nBefore the first lecture, set up your computer so you can compile and run code in Python, Java, C++, and C# from a terminal. Start with the installation overview, then follow the guide for your system:\n\nWindows\nMac\nLinux",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/02 Windows/05 C Sharp.html",
+    "href": "lessons/00 Installation/02 Windows/05 C Sharp.html",
+    "title": "C# on Windows",
+    "section": "",
+    "text": "You need the .NET SDK, version 11.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Windows",
+      "C#"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/02 Windows/05 C Sharp.html#test-it",
+    "href": "lessons/00 Installation/02 Windows/05 C Sharp.html#test-it",
+    "title": "C# on Windows",
+    "section": "Test it",
+    "text": "Test it\nIn your test folder (create a new folder for testing if you do not have one yet), create this file:\nHelloWorld.cs\npublic class Program {\n    public static void Main(string[] args) {\n        System.Console.WriteLine(\"Hello World\");\n    }\n}\nThen build and run it in Git Bash. There are two ways to do this:\nOption 1: a project. This is the normal way to build C# and works with any SDK version. A project folder compiles every .cs file inside it.\ndotnet new console -o HelloWorld\ncd HelloWorld\nReplace the contents of the generated Program.cs with the Hello World code, then run:\ndotnet run\nOption 2: a single file. With .NET 10 or newer you can skip the project and run one file directly:\ndotnet run HelloWorld.cs\nThis is handy for small programs that live in one file, but it only works with a single file at a time. Anything with several .cs files needs a project.\nIt should print Hello World.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Windows",
+      "C#"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/02 Windows/06 Compiling Multiple Files.html",
+    "href": "lessons/00 Installation/02 Windows/06 Compiling Multiple Files.html",
+    "title": "Compiling Multiple Files on Windows",
+    "section": "",
+    "text": "Use the * wildcard to compile every file of a type at once. For C and C++, run these in the Ubuntu terminal:\ng++ -std=c++20 -o program *.cpp\ngcc -o program *.c\nFor Java, run this in Git Bash:\njavac *.java\nFor C#, put all the .cs files in a project folder, and dotnet run compiles them together.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Windows",
+      "Compiling Multiple Files"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/02 Windows/index.html",
+    "href": "lessons/00 Installation/02 Windows/index.html",
+    "title": "Installation on Windows",
+    "section": "",
+    "text": "This guide gets Python, Java, C/C++, and C# working from a terminal on Windows. Work through the pages in order. Remember to close and reopen your terminal after installing each tool.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Windows"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/02 Windows/index.html#contents",
+    "href": "lessons/00 Installation/02 Windows/index.html#contents",
+    "title": "Installation on Windows",
+    "section": "Contents",
+    "text": "Contents\n\nGit Bash\nPython\nJava\nC and C++\nC#\nCompiling Multiple Files",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Windows"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/02 Windows/index.html#take-it-further",
+    "href": "lessons/00 Installation/02 Windows/index.html#take-it-further",
+    "title": "Installation on Windows",
+    "section": "Take it further",
+    "text": "Take it further\nWhen all four Hello World tests work, try Take It Further.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Windows"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/05 Take It Further.html",
+    "href": "lessons/00 Installation/05 Take It Further.html",
+    "title": "Take It Further",
+    "section": "",
+    "text": "To get a bit more practice in each language, let’s write a slightly bigger program in each of Python, Java, C++, and C#.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Take It Further"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/05 Take It Further.html#the-program",
+    "href": "lessons/00 Installation/05 Take It Further.html#the-program",
+    "title": "Take It Further",
+    "section": "The program",
+    "text": "The program\nYour program will ask for a person’s name and their scores on three quizzes. It greets the person by name, then tells them their average quiz score.\nHere is a sample run. The input typed by the user is shown in red.\nWhat is your name? Alice\nEnter your first quiz score: 90\nEnter your second quiz score: 85\nEnter your third quiz score: 80\nHello, Alice!\nYour average quiz score is: 85.0",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Take It Further"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/05 Take It Further.html#requirements",
+    "href": "lessons/00 Installation/05 Take It Further.html#requirements",
+    "title": "Take It Further",
+    "section": "Requirements",
+    "text": "Requirements\n\nCreate a new file in each language. Following each language’s naming convention, the files could be named quiz_average.py, QuizAverage.java, quiz_average.cpp, and QuizAverage.cs.\nAsk the user for their name, then for each quiz score. Show a prompt before each one, as in the sample.\nScores could have decimals (like 92.5), so store them as an appropriate type (not ints).\nWrite a custom function that takes the three scores and returns their average.\nPrint the greeting and the average, worded like the sample.\nUse appropriate idioms and conventions of each language (for example, how it names functions and how it prints).\n\n\n\n\n\n\n\nTipHints (click to reveal)\n\n\n\n\n\nEach tab shows how that language declares a function and reads input. Writing the rest of the program is up to you.\n\nPythonJavaC++C#\n\n\nRead input with input(). It always gives you text, so convert a score with float():\nname = input(\"What is your name? \")\nfirst = float(input(\"Enter your first quiz score: \"))\nA function is declared with def. Define it above the code that calls it:\ndef average(a, b, c):\n    # return the average of a, b, and c\n\n\nUse a Scanner to read input. nextLine() reads text and nextDouble() reads a decimal number:\nimport java.util.Scanner;\n\nScanner scanner = new Scanner(System.in);\nString name = scanner.nextLine();\ndouble first = scanner.nextDouble();\nIn Java, a function is a method inside your class. Give it the static keyword so main can call it directly:\npublic static double average(double a, double b, double c) {\n    // return the average of a, b, and c\n}\n\n\nUse std::getline to read a whole line of text (a name might have a space in it), and std::cin &gt;&gt; to read a number:\nstd::string name;\ndouble first;\n\nstd::getline(std::cin, name);\nstd::cin &gt;&gt; first;\nYou will need #include &lt;string&gt; for std::string. A C++ function must be declared above the code that calls it:\ndouble average(double a, double b, double c) {\n    // return the average of a, b, and c\n}\n\n\nUse Console.ReadLine() to read a line of text, and double.Parse() to convert it to a number:\nstring name = System.Console.ReadLine();\ndouble first = double.Parse(System.Console.ReadLine());\nA function is a method inside your class. By C# convention, method names start with a capital letter:\nstatic double Average(double a, double b, double c) {\n    // return the average of a, b, and c\n}\nYou may see warnings about “possible null” values when you build. They are safe to ignore for this exercise.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Take It Further"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/05 Take It Further.html#running-your-programs",
+    "href": "lessons/00 Installation/05 Take It Further.html#running-your-programs",
+    "title": "Take It Further",
+    "section": "Running your programs",
+    "text": "Running your programs\nCompile and run each program the same way you did for Hello World. The page for your operating system and language shows the exact commands.\nSome things to check when you are done:\n\nDoes the average come out right? Try three scores you can average in your head, such as 90, 85, and 80.\nDoes it work with a score that has a decimal, like 92.5?\nDid you do the averaging in your custom function and not in main?",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Take It Further"
     ]
   },
   {
@@ -419,6 +491,18 @@
     "title": "Installation on Linux",
     "section": "Contents",
     "text": "Contents\n\nPython\nC and C++\nJava\nC#\nCompiling Multiple Files",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Installation on Linux"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/04 Linux/index.html#take-it-further",
+    "href": "lessons/00 Installation/04 Linux/index.html#take-it-further",
+    "title": "Installation on Linux",
+    "section": "Take it further",
+    "text": "Take it further\nWhen all four Hello World tests work, try Take It Further.",
     "crumbs": [
       "Lessons",
       "00 Installation",
@@ -505,6 +589,18 @@
     "title": "Installation Overview",
     "section": "A note on PATH",
     "text": "A note on PATH\nAfter installing any tool, close your terminal and open a new one. A terminal only looks up the PATH once, when it starts, so tools installed afterward will say “command not found” until you reopen it.",
+    "crumbs": [
+      "Lessons",
+      "00 Installation",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "lessons/00 Installation/01 Overview.html#when-everything-works",
+    "href": "lessons/00 Installation/01 Overview.html#when-everything-works",
+    "title": "Installation Overview",
+    "section": "When everything works",
+    "text": "When everything works\nOnce all four Hello World tests run, try Take It Further. It is a short program you write yourself in each language.",
     "crumbs": [
       "Lessons",
       "00 Installation",

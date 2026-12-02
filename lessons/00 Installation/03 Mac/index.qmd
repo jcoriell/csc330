@@ -17,3 +17,7 @@ This guide gets Python, Java, C/C++, and C# working from a terminal on a Mac. Wo
 5. [C#](05 C Sharp.qmd)
 
 6. [Compiling Multiple Files](06 Compiling Multiple Files.qmd)
+
+## Take it further
+
+When all four Hello World tests work, try [Take It Further](../05 Take It Further.qmd).

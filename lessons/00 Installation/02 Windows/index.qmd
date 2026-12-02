@@ -21,3 +21,7 @@ The C# install can be done with `winget`, which is built into Windows 10 and 11.
 5. [C#](05 C Sharp.qmd)
 
 6. [Compiling Multiple Files](06 Compiling Multiple Files.qmd)
+
+## Take it further
+
+When all four Hello World tests work, try [Take It Further](../05 Take It Further.qmd).

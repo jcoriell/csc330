@@ -38,3 +38,7 @@ dotnet --version
 ## A note on PATH
 
 After installing any tool, **close your terminal and open a new one**. A terminal only looks up the PATH once, when it starts, so tools installed afterward will say "command not found" until you reopen it.
+
+## When everything works
+
+Once all four Hello World tests run, try [Take It Further](05 Take It Further.qmd). It is a short program you write yourself in each language.
